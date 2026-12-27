@@ -1,0 +1,49 @@
+ZijinAgent Linux Base SDK
+Third-party notices for the commercial distribution
+
+Keep this file and the accompanying license texts with the SDK. These notices
+identify third-party materials and do not license the proprietary SDK, models,
+data or trademarks. System dependencies are described in THIRD_PARTY_NOTICES.txt.
+
+Business library
+
+licenses/SDK-DEPENDENCIES.txt contains the upstream license texts, author
+notices and the license comments for the two embedded headers. Entries cover
+build inputs, including portions that the linker may omit.
+
+* sherpa-onnx 1.12.23, Apache-2.0. Modified for runtime loading, diagnostics,
+  keyword handling, stream state and the commercial build configuration.
+  https://github.com/k2-fsa/sherpa-onnx/tree/d25adcaaeaf436d83d5690f514903d14c72c90b0
+  Includes material from Kaldi, k2 and icefall. Credits for text utilities,
+  resampling, FST utilities, math and language-model code include Saarland
+  University, Microsoft Corporation, Pegah Ghahremani, IMSL, PKU-HKUST,
+  Wei Shi, Yanqing Sun, Junjie Wang, Johns Hopkins University, Daniel Povey,
+  Xiaomi Corporation, Fangjun Kuang, Pingfeng Luo, Tilde SIA and Askars Salimbajevs.
+* kaldi-native-fbank 1.22.3 and kaldi-decoder 0.2.11, Apache-2.0.
+* kaldifst 1.7.17, Apache-2.0. Diagnostic settings modified. See the
+  additional authorship notice in the original license.
+* OpenFst, sherpa-onnx-2024-06-19, Apache-2.0. Linux build settings adjusted.
+* Kiss FFT febd4caeed32e33ad8b2e0bb5ea77542c40f18ec, BSD-3-Clause.
+* simple-sentencepiece 0.7, Apache-2.0. Embedded Darts-clone by Susumu Yata
+  (BSD-2-Clause) and ThreadPool by Jakob Progsch and Václav Zeman (zlib)
+  retain their own notices.
+* JSON for Modern C++ 3.12.0, Niels Lohmann, MIT.
+* Eigen 3.4.0, primarily MPL-2.0. See the accompanying COPYING files for
+  file-specific terms. Source for this version is available at
+  https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.gz
+
+Runtime library
+
+ONNX Runtime 1.23.2, Copyright (c) Microsoft Corporation, MIT. Built for
+Linux ARM64 CPU with changes to the library name, loading paths, binding
+and build path handling. Source for the upstream version is available at
+https://github.com/microsoft/onnxruntime/tree/a83fc4d58cb48eb68890dd689f94f28288cf2278
+
+licenses/ONNXRUNTIME-LICENSE.txt and licenses/ONNXRUNTIME-THIRD-PARTY-NOTICES.txt
+contain the original runtime license and notices. The upstream list includes
+optional components. licenses/ONNXRUNTIME-DEPENDENCIES.txt supplements those
+notices with license texts from this build's dependency sources. These include
+JSON for Modern C++ 3.11.3 by Niels Lohmann (MIT), Boost.Mp11 1.82.0 by Peter
+Dimov (Boost Software License 1.0) and a separate Eigen revision. Source for
+this Eigen revision is available at
+https://github.com/eigen-mirror/eigen/archive/1d8b82b0740839c0de7f1242a3585e3390ff5f33/eigen-1d8b82b0740839c0de7f1242a3585e3390ff5f33.zip

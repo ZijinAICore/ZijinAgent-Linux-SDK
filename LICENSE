@@ -1,0 +1,32 @@
+ZijinAgent Linux SDK 授权范围
+
+本说明适用于公开仓库和配套的 Linux SDK 发行包。
+
+一、Demo 自有源码
+
+紫金语音有权许可的下列自有源码和构建脚本，按 Apache License,
+Version 2.0 授权。完整条款见 legal/licenses/APACHE-2.0.txt。
+
+  demo/*.cpp、demo/*.h
+  examples/v1.c
+  scripts/build.sh
+
+该许可不扩展至独立提供的 SDK、模型、数据、凭据、商标、标志和另有
+许可声明的第三方内容。
+
+二、商业 SDK 和资源
+
+  sdk/include/ 下的 SDK 接口头文件
+  sdk/lib/ 下的业务库和配套运行库
+  sdk/resources/ 下的加密资源和索引，以及发行包中 model/ 下的同版副本
+
+这些文件随示例提供，以便编译和接入。紫金语音自有 SDK 与资源的评估、
+部署、商用、设备数量、期限及再分发权限以适用的商业授权协议为准。
+请保留同版本的库、资源及许可声明。取得激活凭据不等同于获得再分发权。
+如需确认授权范围，请联系紫金语音。本文不另行授予文档或商标许可。
+
+三、第三方内容
+
+第三方组件的版权和许可各自保留。请查阅 legal/THIRD_PARTY_NOTICES.txt、
+legal/SDK_NOTICES.txt 及 legal/licenses/ 下的相关原文。本说明不限制
+第三方许可直接授予的权利。
